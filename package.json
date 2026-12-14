@@ -1,0 +1,29 @@
+{
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "next": "^14.2.18",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "description": "woD \u2014 treino do dia para o aluno e montagem/libera\u00e7\u00e3o de treinos para o professor (PWA).",
+  "devDependencies": {
+    "@types/node": "^20.16.0",
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "name": "app-wod",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "icons": "python3 scripts/generate-icons.py",
+    "lint": "next lint",
+    "start": "next start",
+    "prebuild": "node scripts/restore-assets.mjs"
+  },
+  "version": "1.0.0"
+}
