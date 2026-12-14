@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Gera os ícones PWA do woD: quadrado vermelho profundo #A61A2D,
-logo wD (w minúsculo, D maiúsculo) em creme #F4F0E8 na fonte Deniz Display.
+logo woD (w e o minúsculos, D maiúsculo) em creme #F4F0E8 na fonte Deniz Display.
 
 Uso: python3 scripts/generate-icons.py  (ou: npm run icons)
 """
@@ -13,7 +13,7 @@ FONT = ROOT / "public" / "fonts" / "DenizDisplay-Regular.ttf"
 OUT = ROOT / "public" / "icons"
 RED = (166, 26, 45, 255)      # #A61A2D vermelho profundo
 CREAM = (244, 240, 232, 255)  # #F4F0E8 creme
-TEXT = "wD"
+TEXT = "woD"
 
 
 def draw(size: int, rounded: bool, text_ratio: float) -> Image.Image:

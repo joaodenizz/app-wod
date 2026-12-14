@@ -127,7 +127,7 @@ p {
   border-radius: 0.75rem;
   background: var(--accent);
   color: var(--on-accent);
-  font-size: 1.35rem;
+  font-size: 1rem;
   line-height: 1;
   letter-spacing: 0.01em;
   flex-shrink: 0;
@@ -137,7 +137,7 @@ p {
   width: 4.5rem;
   height: 4.5rem;
   border-radius: 1.25rem;
-  font-size: 2.2rem;
+  font-size: 1.65rem;
 }
 
 .wordmark {

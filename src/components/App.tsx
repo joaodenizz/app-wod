@@ -32,7 +32,7 @@ import {
 function Logo({ large = false }: { large?: boolean }) {
   return (
     <span aria-hidden className={`font-deniz logo${large ? " logo-lg" : ""}`}>
-      wD
+      woD
     </span>
   );
 }
